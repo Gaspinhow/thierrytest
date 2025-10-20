@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thierry Foulon - Photographe Paris Lyon</title>
+    <meta name="description" content="Photographe professionnel basé à Paris et Lyon. Spécialisé dans les portraits, reportages et photographie d'entreprise depuis 1997.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">THIERRY FOULON</a>
+            <button class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Accueil</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#about" class="nav-link">À Propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-title-line">Capturer</span>
+                <span class="hero-title-line">L'Essence</span>
+                <span class="hero-title-line">Du Moment</span>
+            </h1>
+            <p class="hero-subtitle">Photographe professionnel • Paris & Lyon</p>
+            <a href="#portfolio" class="btn-primary">Découvrir mon travail</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="portfolio-preview" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">Mon Univers Photographique</h2>
+                <p class="section-description">
+                    Découvrez mes différents domaines d'expertise, du portrait à la photographie d'entreprise
+                </p>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Portraits -->
+                <div class="portfolio-card" data-category="portraits">
+                    <div class="portfolio-card-image">
+                        <div class="portfolio-placeholder portraits-bg"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Portraits</h3>
+                                <p>Capturer l'authenticité et la personnalité de chaque sujet</p>
+                                <button class="btn-secondary">Explorer</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reportages -->
+                <div class="portfolio-card" data-category="reportages">
+                    <div class="portfolio-card-image">
+                        <div class="portfolio-placeholder reportages-bg"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Reportages</h3>
+                                <p>Raconter des histoires à travers l'image en mouvement</p>
+                                <button class="btn-secondary">Explorer</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Still Lives -->
+                <div class="portfolio-card" data-category="still-lives">
+                    <div class="portfolio-card-image">
+                        <div class="portfolio-placeholder still-lives-bg"></div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Natures Mortes</h3>
+                                <p>La beauté dans la simplicité et les détails</p>
+                                <button class="btn-secondary">Explorer</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Collaborations</span>
+                <h2 class="section-title">Ils Me Font Confiance</h2>
+            </div>
+            <div class="clients-grid">
+                <div class="client-category">
+                    <h4>Cabinets d'Avocats</h4>
+                    <ul>
+                        <li>Hogan Lovells</li>
+                        <li>Lavoix</li>
+                        <li>Latournerie Wolfrom</li>
+                        <li>Advant Altana</li>
+                    </ul>
+                </div>
+                <div class="client-category">
+                    <h4>Grandes Écoles</h4>
+                    <ul>
+                        <li>ESCP Business School</li>
+                        <li>42</li>
+                        <li>EPITECH</li>
+                        <li>SupBiotech</li>
+                        <li>IPSA</li>
+                    </ul>
+                </div>
+                <div class="client-category">
+                    <h4>Entreprises</h4>
+                    <ul>
+                        <li>RX Global</li>
+                        <li>Ipanema</li>
+                        <li>Legrand</li>
+                        <li>Hospices Civils de Lyon</li>
+                        <li>Sopra Steria</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label">À Propos</span>
+                    <h2 class="section-title">Thierry Foulon</h2>
+                    <div class="about-description">
+                        <p>
+                            <strong>Photographe depuis 1997</strong>, basé à Paris et à Lyon, je me déplace dans toute la France 
+                            comme à l'étranger pour réaliser des portraits, des reportages et des événements pour des 
+                            cabinets d'avocats, des Grandes Écoles et des entreprises reconnues, ainsi que des particuliers.
+                        </p>
+                        <p>
+                            Dans chacune de mes images, <strong>j'aime saisir le vivant, le mouvement, l'incarné</strong>. 
+                            Pour mieux capturer ce naturel, j'ai beaucoup de plaisir à sortir du studio pour aller découvrir, 
+                            l'appareil sur le dos, l'univers de celles et ceux que je m'apprête à photographier.
+                        </p>
+                        <p>
+                            Quand je ne travaille pas, j'arpente la montagne dès que possible avec ma compagne et mon chien, 
+                            à skis, en marchant ou… en courant.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">28+</span>
+                            <span class="stat-label">Années d'Expérience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Projets Réalisés</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Villes de Base</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="photographer-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-label">Contact</span>
+                    <h2 class="section-title">Discutons de Votre Projet</h2>
+                    <p class="contact-description">
+                        Que ce soit pour un portrait, un reportage d'entreprise ou un événement, 
+                        je serais ravi d'échanger avec vous sur vos besoins photographiques.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <a href="tel:+33660668164">+33 6 60 66 81 64</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Localisation</h4>
+                                <p>Paris & Lyon, France</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M12 6v6l4 2"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Disponibilité</h4>
+                                <p>France & International</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="project">Type de projet</label>
+                        <select id="project" name="project" required>
+                            <option value="">Sélectionnez un type</option>
+                            <option value="portrait">Portrait</option>
+                            <option value="reportage">Reportage</option>
+                            <option value="evenement">Événement</option>
+                            <option value="entreprise">Photographie d'entreprise</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3>THIERRY FOULON</h3>
+                    <p>Photographe professionnel depuis 1997</p>
+                </div>
+                <div class="footer-right">
+                    <p>&copy; 2025 Thierry Foulon. Tous droits réservés.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
